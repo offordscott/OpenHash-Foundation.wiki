@@ -1,0 +1,1 @@
+[Geohashing Workshop Leader's Guide](https://github.com/offordscott/OpenHash-Foundation/wiki/Geohashing-Workshop-Leader's-Guide)
